@@ -1,92 +1,175 @@
 # ClownPierce's Scythe – Proprietary License
 
-**Copyright © 2026 The Creator of ClownPierce's Scythe. All Rights Reserved.**
+**Copyright © 2026 Mikrobe Developing. All Rights Reserved.**
 
-This software, including all associated source code, assets, textures, models, sounds, documentation and other original content, is protected by copyright law.
+This license governs the use, distribution and reproduction of **ClownPierce's Scythe**, a Minecraft modification developed by Mikrobe Developing.
 
-Unless explicitly stated otherwise, all rights are reserved by the original creator.
+ClownPierce's Scythe is proprietary software. All rights not explicitly granted under this license are reserved by the original creator.
 
-## 1. Ownership
+By downloading, installing or using this modification, you agree to comply with the terms outlined below.
+
+---
+
+## 1. Ownership and Copyright
 
 ClownPierce's Scythe is an independently developed Minecraft modification.
 
-All original code, assets, designs, textures, models, sounds and other creative materials included in this project remain the intellectual property of their respective copyright holders.
+All original code, assets, textures, models, sounds, designs, documentation and other creative materials included in this project remain the intellectual property of Mikrobe Developing, unless otherwise stated.
 
-Nothing in this license transfers ownership or copyright to any third party.
+No ownership or copyright is transferred to users, distributors or third parties through downloading or using this modification.
 
-## 2. Permissions and Restrictions
+## 2. Personal Use
 
-Without prior explicit written permission from the original author, you are NOT permitted to:
+Users are permitted to:
 
-- **Redistribute:** Reupload, republish, mirror, host or otherwise distribute this mod or any substantial portion of its original content on third-party websites or platforms.
-- **Modify:** Create, publish or distribute modified, adapted or derivative versions of this mod.
-- **Rehost:** Upload the mod's downloadable files to alternative download websites, file-sharing services or other distribution platforms.
-- **Commercialize:** Sell, sublicense, monetize or commercially exploit this mod or its original content.
-- **Repackage:** Include this mod or its original assets in another mod, modpack or software distribution without permission.
-- **Claim Ownership:** Claim authorship, ownership or original development of this mod or its original content.
+- Download ClownPierce's Scythe from its officially authorized distribution sources.
+- Install and use the modification for personal gameplay.
+- Use the modification on singleplayer and multiplayer Minecraft servers.
+- Configure available settings for personal use.
+- Create screenshots, videos and other content showcasing the modification.
 
-Providing credit, linking to the original project or retaining the original author's name does not constitute permission to perform any of the activities listed above.
+Personal use does not grant permission to redistribute, reupload or publish copies of the modification.
 
-## 3. Personal Use
+## 3. Redistribution and Rehosting
 
-Users may download, install and use ClownPierce's Scythe for personal, non-commercial gameplay through its officially authorized distribution channels.
+**Redistribution of ClownPierce's Scythe is prohibited without prior explicit written permission from the original creator, except where expressly permitted under Section 4 (Modpack Distribution).**
 
-Personal use does not grant permission to redistribute, modify or republish the mod.
+The following activities are prohibited:
 
-## 4. Official Distribution
+- Reuploading the modification to third-party websites or platforms.
+- Hosting or mirroring downloadable copies of the modification.
+- Republishing the modification under another project name or creator account.
+- Distributing standalone copies through file-sharing services or alternative download websites.
+- Uploading the modification to third-party mod distribution platforms without permission.
+- Redistributing the modification as part of another standalone software project without permission.
 
-The only officially authorized download source for ClownPierce's Scythe is:
+Providing attribution, credit or a link to the original project does not independently grant permission to redistribute the modification.
 
-**Modrinth:** https://modrinth.com/mod/clownscythe
+## 4. Modpack Distribution
 
-Any third-party website distributing this mod must obtain explicit written authorization from the original author, unless an applicable pre-existing licence grants that right.
+**Including ClownPierce's Scythe in Minecraft modpacks is explicitly permitted without requiring individual written permission**, provided all of the following conditions are met:
 
-## 5. Third-Party Content
+1. The mod must be distributed as part of a genuine Minecraft modpack.
+2. The original mod files must remain unmodified.
+3. The modpack must not claim ownership or authorship of ClownPierce's Scythe.
+4. Appropriate credit must be provided to Mikrobe Developing.
+5. The official Modrinth project must be linked:
+   https://modrinth.com/mod/clownscythe
+6. The modpack must not separately redistribute or advertise the modification as its own standalone download.
 
-This license applies only to original material owned by the creator of ClownPierce's Scythe.
+Modpack creators may distribute modpacks containing ClownPierce's Scythe through platforms such as Modrinth, CurseForge and other Minecraft modpack distribution services.
 
-Third-party libraries, dependencies and other externally licensed materials remain subject to their respective licenses and terms.
+**Commercial modpacks:** Selling, paywalling or otherwise commercially exploiting a modpack containing ClownPierce's Scythe requires prior explicit written permission from the original creator.
 
-Nothing in this license overrides the rights granted by those third-party licenses.
+This permission applies exclusively to modpack distribution and does not grant general redistribution rights.
 
-## 6. Permission Requests
+## 5. Modification and Derivative Works
 
-Requests for redistribution, modification, republishing, commercial use or other permissions must be submitted directly to the original author.
+Without prior explicit written permission from the original creator, users are not permitted to:
+
+- Publish modified versions of ClownPierce's Scythe.
+- Distribute modified or adapted versions of its original code.
+- Create and distribute derivative versions containing substantial portions of its original copyrighted materials.
+- Repackage modified versions under another project name.
+- Claim ownership or authorship of modified versions.
+
+Personal configuration and local changes that are not publicly distributed are permitted, provided they do not violate applicable third-party rights.
+
+## 6. Commercial Use
+
+Commercial exploitation of ClownPierce's Scythe or its original copyrighted materials is prohibited without prior explicit written permission.
+
+This includes, but is not limited to:
+
+- Selling the modification or copies of its files.
+- Charging users specifically for access to the modification.
+- Selling standalone copies through third-party platforms.
+- Commercially licensing or sublicensing its original assets.
+- Using its original copyrighted materials in commercial products without permission.
+
+Normal gameplay on multiplayer servers, including servers that generate revenue through unrelated services, is not automatically prohibited by this section.
+
+The modpack permissions described in Section 4 remain subject to their own conditions.
+
+## 7. Showcases, Reviews and Content Creation
+
+Users are explicitly permitted to create and publish:
+
+- YouTube videos.
+- Livestreams.
+- Reviews and tutorials.
+- Screenshots and gameplay recordings.
+- Articles and other written showcases.
+
+These activities are permitted provided that:
+
+- Appropriate credit is given to Mikrobe Developing.
+- The official Modrinth project is linked where reasonably possible.
+- Original downloadable mod files are not independently redistributed.
+
+Monetization of independently created videos, livestreams and reviews is permitted, provided the creator does not sell or redistribute the modification itself.
+
+## 8. Third-Party Components
+
+This license applies exclusively to original materials owned by Mikrobe Developing.
+
+External libraries, dependencies and other third-party components included in or required by the modification remain subject to their respective licenses.
+
+Nothing in this license overrides or restricts rights granted by applicable third-party licenses.
+
+## 9. Permission Requests
+
+Requests for additional permissions, including standalone redistribution, commercial use, republishing or other activities not explicitly permitted by this license, must be submitted directly to the original creator.
 
 Permission must be explicitly granted in writing before the relevant activity takes place.
 
 Silence, lack of response, attribution or linking to the original project must not be interpreted as permission.
 
-## 7. Copyright Infringement
+## 10. Copyright Enforcement
 
-Unauthorized use or distribution of copyrighted material may constitute copyright infringement.
+Unauthorized use, reproduction or distribution of copyrighted materials may constitute copyright infringement under applicable laws.
 
-The copyright holder reserves the right to pursue appropriate remedies under applicable copyright laws, including requesting the removal of unauthorized copies from hosting platforms and distribution websites.
+The original creator reserves the right to pursue appropriate legal remedies in cases of unauthorized use or distribution.
 
-## 8. No Warranty
+This may include:
 
-This mod is provided "AS IS", without warranties of any kind, to the maximum extent permitted by applicable law.
+- Requesting removal of unauthorized copies.
+- Submitting copyright complaints to hosting providers and distribution platforms.
+- Requesting removal of unauthorized download mirrors.
+- Pursuing other remedies available under applicable copyright laws.
 
-The original author is not responsible for damages arising from the use or inability to use this software, to the extent permitted by applicable law.
+## 11. Disclaimer and Warranty
 
-## 9. Applicable Law
+ClownPierce's Scythe is provided "AS IS", without warranties of any kind, to the maximum extent permitted by applicable law.
+
+The original creator does not guarantee that the modification will be free of bugs, errors or compatibility issues.
+
+Nothing in this section excludes mandatory consumer rights or other protections that cannot legally be excluded.
+
+## 12. Applicable Law and Severability
 
 This license is subject to applicable copyright laws and other relevant legislation.
 
-Nothing in this license is intended to exclude or limit mandatory rights or protections that cannot legally be excluded.
+If any provision of this license is found to be invalid or unenforceable, the remaining provisions shall remain effective to the extent permitted by law.
 
-## 10. Final Terms
+Nothing in this license is intended to exclude or limit mandatory statutory rights.
 
-By downloading or using ClownPierce's Scythe, you acknowledge that the mod is protected by copyright and that its use is subject to applicable legal requirements.
+## 13. Final Terms
 
-If any provision of this license is found to be unenforceable, the remaining provisions shall remain in effect to the extent permitted by law.
+All rights not expressly granted under this license remain reserved by the original creator.
+
+Any use of ClownPierce's Scythe outside the permissions explicitly described in this document requires prior written authorization.
+
+This license applies to releases designated as being distributed under this license. Previous releases remain subject to the license terms under which they were originally distributed.
 
 ---
 
-**Original Creator:** The Creator of ClownPierce's Scythe
+**Original Creator:** Mikrobe Developing
 
-**Official Project:** https://modrinth.com/mod/clownscythe
+**Project:** ClownPierce's Scythe
 
-**Copyright:** © 2026. All Rights Reserved.
+**Official Distribution:** https://modrinth.com/mod/clownscythe
+
+**Copyright:** © 2026 Mikrobe Developing. All Rights Reserved.
 
 **License:** Proprietary – All Rights Reserved
